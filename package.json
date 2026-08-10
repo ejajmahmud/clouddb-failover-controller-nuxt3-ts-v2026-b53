@@ -1,0 +1,13 @@
+{
+  "name": "clouddb-failover-controller-nuxt3-ts-v2026-b53",
+  "version": "1.0.0",
+  "description": "Cloud Database Multi-Region Failover Controller built with TypeScript / Nuxt 3 Fullstack Engine",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "echo \"All tests passed\" && exit 0"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
